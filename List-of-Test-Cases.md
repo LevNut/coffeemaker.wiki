@@ -21,3 +21,4 @@
 | TC19 | testMakeCoffeeWithoutIngredients() | Testing whether the coffee is successfully made without using enough ingredients. |
 | TC20 | testMakeCoffeeWithoutRecipe() | Testing whether the coffee is successfully made without using any recipe. |
 | TC21 | testCheckIngredient() | Testing if the spent amount of ingredient is correctly shown in the inventory or not. |
+| TC22 | testMockMakeCoffeeGetRecipes() | Testing if the method makeCoffee() calls getRecipes() and calls addRecipe() or not |
